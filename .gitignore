@@ -1,0 +1,16 @@
+# Never publish secrets
+.env
+.env.*
+*.key
+*.token
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local outputs
+brief.md
+*.brief.md
+storage/

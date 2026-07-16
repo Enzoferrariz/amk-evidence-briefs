@@ -1,0 +1,12 @@
+# AMK Evidence Briefs — requirements
+# Minimal by design. Abstracts need NO key (EuropePMC). Only the
+# distillation step needs an OpenAI-compatible endpoint (bring your own key).
+
+# Standard library only is enough to FETCH + RENDER.
+# The distill() step uses urllib (stdlib) against an HTTP endpoint,
+# so no third-party HTTP client is strictly required.
+#
+# If you prefer the `requests` convenience, uncomment:
+# requests>=2.28
+
+# Pinned-for-reproducibility note: this tool runs on Python 3.10+.
